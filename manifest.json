@@ -1,178 +1,6 @@
 {
   "videos": [
     {
-      "id": "pub-sjjm_571_VIDEO",
-      "title": "71. We Are Jehovah's Army! (With Audio Descriptions)",
-      "ad_source": "https://cfp2.jw-cdn.org/a/306725/1/o/sjjm_E_571_r144P.3gp",
-      "ad_files": [
-        {
-          "label": "144p",
-          "url": "https://cfp2.jw-cdn.org/a/306725/1/o/sjjm_E_571_r144P.3gp"
-        },
-        {
-          "label": "240p",
-          "url": "https://cfp2.jw-cdn.org/a/114388/1/o/sjjm_E_571_r240P.mp4"
-        },
-        {
-          "label": "360p",
-          "url": "https://cfp2.jw-cdn.org/a/f352bf4/1/o/sjjm_E_571_r360P.mp4"
-        },
-        {
-          "label": "480p",
-          "url": "https://cfp2.jw-cdn.org/a/42aea6/1/o/sjjm_E_571_r480P.mp4"
-        },
-        {
-          "label": "720p",
-          "url": "https://cfp2.jw-cdn.org/a/61f612/1/o/sjjm_E_571_r720P.mp4"
-        }
-      ],
-      "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_571_lg.jpg",
-      "original": "https://cfp2.jw-cdn.org/a/63e41d/2/o/sjjm_E_071_r144P.3gp",
-      "original_title": "71. We Are Jehovah's Army!",
-      "paired_by": "key",
-      "alternatives": []
-    },
-    {
-      "id": "pub-sjjm_661_VIDEO",
-      "title": "161. To Do Your Will Is My Delight (With Audio Descriptions)",
-      "ad_source": "https://cfp2.jw-cdn.org/a/9d883a/2/o/sjjm_E_661_r144P.3gp",
-      "ad_files": [
-        {
-          "label": "144p",
-          "url": "https://cfp2.jw-cdn.org/a/9d883a/2/o/sjjm_E_661_r144P.3gp"
-        },
-        {
-          "label": "240p",
-          "url": "https://cfp2.jw-cdn.org/a/fe3f23f/2/o/sjjm_E_661_r240P.mp4"
-        },
-        {
-          "label": "360p",
-          "url": "https://cfp2.jw-cdn.org/a/5df180b/2/o/sjjm_E_661_r360P.mp4"
-        },
-        {
-          "label": "480p",
-          "url": "https://cfp2.jw-cdn.org/a/4bf28cd/2/o/sjjm_E_661_r480P.mp4"
-        },
-        {
-          "label": "720p",
-          "url": "https://cfp2.jw-cdn.org/a/ff77bc/2/o/sjjm_E_661_r720P.mp4"
-        }
-      ],
-      "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_661_lg.jpg",
-      "original": "https://cfp2.jw-cdn.org/a/5d486b4/2/o/sjjm_E_161_r144P.3gp",
-      "original_title": "161. To Do Your Will Is My Delight",
-      "paired_by": "key",
-      "alternatives": []
-    },
-    {
-      "id": "pub-sjjm_507_VIDEO",
-      "title": "7. Jehovah, Our Strength (With Audio Descriptions)",
-      "ad_source": "https://cfp2.jw-cdn.org/a/6bc9ea/1/o/sjjm_E_507_r144P.3gp",
-      "ad_files": [
-        {
-          "label": "144p",
-          "url": "https://cfp2.jw-cdn.org/a/6bc9ea/1/o/sjjm_E_507_r144P.3gp"
-        },
-        {
-          "label": "240p",
-          "url": "https://cfp2.jw-cdn.org/a/2bb884a/1/o/sjjm_E_507_r240P.mp4"
-        },
-        {
-          "label": "360p",
-          "url": "https://cfp2.jw-cdn.org/a/f712f8/1/o/sjjm_E_507_r360P.mp4"
-        },
-        {
-          "label": "480p",
-          "url": "https://cfp2.jw-cdn.org/a/7e97d74/1/o/sjjm_E_507_r480P.mp4"
-        },
-        {
-          "label": "720p",
-          "url": "https://cfp2.jw-cdn.org/a/101adce/1/o/sjjm_E_507_r720P.mp4"
-        }
-      ],
-      "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_507_lg.jpg",
-      "original": "https://cfp2.jw-cdn.org/a/49b58f/1/o/sjjm_E_007_r240P.mp4",
-      "original_title": "7. Jehovah, Our Strength",
-      "paired_by": "key",
-      "alternatives": []
-    },
-    {
-      "id": "pub-sjjm_546_VIDEO",
-      "title": "46. We Thank You, Jehovah (With Audio Descriptions)",
-      "ad_source": "https://cfp2.jw-cdn.org/a/933a428/1/o/sjjm_E_546_r144P.3gp",
-      "ad_files": [
-        {
-          "label": "144p",
-          "url": "https://cfp2.jw-cdn.org/a/933a428/1/o/sjjm_E_546_r144P.3gp"
-        },
-        {
-          "label": "240p",
-          "url": "https://cfp2.jw-cdn.org/a/089acf2/1/o/sjjm_E_546_r240P.mp4"
-        },
-        {
-          "label": "360p",
-          "url": "https://cfp2.jw-cdn.org/a/4c85ca/1/o/sjjm_E_546_r360P.mp4"
-        },
-        {
-          "label": "480p",
-          "url": "https://cfp2.jw-cdn.org/a/6e87153/1/o/sjjm_E_546_r480P.mp4"
-        },
-        {
-          "label": "720p",
-          "url": "https://cfp2.jw-cdn.org/a/574fb4b/1/o/sjjm_E_546_r720P.mp4"
-        }
-      ],
-      "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_546_lg.jpg",
-      "original": "https://cfp2.jw-cdn.org/a/410b34/1/o/sjjm_E_046_r240P.mp4",
-      "original_title": "46. We Thank You, Jehovah",
-      "paired_by": "key",
-      "alternatives": [
-        {
-          "url": "https://cfp2.jw-cdn.org/a/fca0fc/1/o/pksjj_E_046_r144P.3gp",
-          "title": "46.  We Thank You, Jehovah",
-          "how": "title"
-        }
-      ]
-    },
-    {
-      "id": "pub-sjjm_639_VIDEO",
-      "title": "139. See Yourself When All Is New (With Audio Descriptions)",
-      "ad_source": "https://cfp2.jw-cdn.org/a/670c14/2/o/sjjm_E_639_r144P.3gp",
-      "ad_files": [
-        {
-          "label": "144p",
-          "url": "https://cfp2.jw-cdn.org/a/670c14/2/o/sjjm_E_639_r144P.3gp"
-        },
-        {
-          "label": "240p",
-          "url": "https://cfp2.jw-cdn.org/a/b27257/2/o/sjjm_E_639_r240P.mp4"
-        },
-        {
-          "label": "360p",
-          "url": "https://cfp2.jw-cdn.org/a/734ad6/2/o/sjjm_E_639_r360P.mp4"
-        },
-        {
-          "label": "480p",
-          "url": "https://cfp2.jw-cdn.org/a/5c4f88/2/o/sjjm_E_639_r480P.mp4"
-        },
-        {
-          "label": "720p",
-          "url": "https://cfp2.jw-cdn.org/a/6bc675/2/o/sjjm_E_639_r720P.mp4"
-        }
-      ],
-      "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_639_lg.jpg",
-      "original": "https://cfp2.jw-cdn.org/a/c4f83e/1/o/sjjm_E_139_r240P.mp4",
-      "original_title": "139. See Yourself When All Is New",
-      "paired_by": "key",
-      "alternatives": [
-        {
-          "url": "https://cfp2.jw-cdn.org/a/631460/1/o/pksjj_E_139_r144P.3gp",
-          "title": "139. See Yourself When All Is New",
-          "how": "title"
-        }
-      ]
-    },
-    {
       "id": "pub-sjjm_549_VIDEO",
       "title": "49. Making Jehovah's Heart Glad (With Audio Descriptions)",
       "ad_source": "https://cfp2.jw-cdn.org/a/999000/1/o/sjjm_E_549_r144P.3gp",
@@ -405,6 +233,178 @@
       "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_654_lg.jpg",
       "original": "https://cfp2.jw-cdn.org/a/9060de7/2/o/sjjm_E_154_r144P.3gp",
       "original_title": "154. Unfailing Love",
+      "paired_by": "key",
+      "alternatives": []
+    },
+    {
+      "id": "pub-sjjm_628_VIDEO",
+      "title": "128. Enduring to the End (With Audio Descriptions)",
+      "ad_source": "https://cfp2.jw-cdn.org/a/c7eb68/1/o/sjjm_E_628_r144P.3gp",
+      "ad_files": [
+        {
+          "label": "144p",
+          "url": "https://cfp2.jw-cdn.org/a/c7eb68/1/o/sjjm_E_628_r144P.3gp"
+        },
+        {
+          "label": "240p",
+          "url": "https://cfp2.jw-cdn.org/a/4791dd8/1/o/sjjm_E_628_r240P.mp4"
+        },
+        {
+          "label": "360p",
+          "url": "https://cfp2.jw-cdn.org/a/13f79f4/1/o/sjjm_E_628_r360P.mp4"
+        },
+        {
+          "label": "480p",
+          "url": "https://cfp2.jw-cdn.org/a/333fe11/1/o/sjjm_E_628_r480P.mp4"
+        },
+        {
+          "label": "720p",
+          "url": "https://cfp2.jw-cdn.org/a/950399/1/o/sjjm_E_628_r720P.mp4"
+        }
+      ],
+      "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_628_lg.jpg",
+      "original": "https://cfp2.jw-cdn.org/a/5a9ffb9/1/o/sjjm_E_128_r240P.mp4",
+      "original_title": "128. Enduring to the End",
+      "paired_by": "key",
+      "alternatives": []
+    },
+    {
+      "id": "pub-sjjm_639_VIDEO",
+      "title": "139. See Yourself When All Is New (With Audio Descriptions)",
+      "ad_source": "https://cfp2.jw-cdn.org/a/670c14/2/o/sjjm_E_639_r144P.3gp",
+      "ad_files": [
+        {
+          "label": "144p",
+          "url": "https://cfp2.jw-cdn.org/a/670c14/2/o/sjjm_E_639_r144P.3gp"
+        },
+        {
+          "label": "240p",
+          "url": "https://cfp2.jw-cdn.org/a/b27257/2/o/sjjm_E_639_r240P.mp4"
+        },
+        {
+          "label": "360p",
+          "url": "https://cfp2.jw-cdn.org/a/734ad6/2/o/sjjm_E_639_r360P.mp4"
+        },
+        {
+          "label": "480p",
+          "url": "https://cfp2.jw-cdn.org/a/5c4f88/2/o/sjjm_E_639_r480P.mp4"
+        },
+        {
+          "label": "720p",
+          "url": "https://cfp2.jw-cdn.org/a/6bc675/2/o/sjjm_E_639_r720P.mp4"
+        }
+      ],
+      "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_639_lg.jpg",
+      "original": "https://cfp2.jw-cdn.org/a/c4f83e/1/o/sjjm_E_139_r240P.mp4",
+      "original_title": "139. See Yourself When All Is New",
+      "paired_by": "key",
+      "alternatives": [
+        {
+          "url": "https://cfp2.jw-cdn.org/a/631460/1/o/pksjj_E_139_r144P.3gp",
+          "title": "139. See Yourself When All Is New",
+          "how": "title"
+        }
+      ]
+    },
+    {
+      "id": "pub-osg_516_VIDEO",
+      "title": "Imagine the Time (With Audio Descriptions)",
+      "ad_source": "https://cfp2.jw-cdn.org/a/761114/1/o/osg_E_516_r144P.3gp",
+      "ad_files": [
+        {
+          "label": "144p",
+          "url": "https://cfp2.jw-cdn.org/a/761114/1/o/osg_E_516_r144P.3gp"
+        },
+        {
+          "label": "240p",
+          "url": "https://cfp2.jw-cdn.org/a/8775593/1/o/osg_E_516_r240P.mp4"
+        },
+        {
+          "label": "360p",
+          "url": "https://cfp2.jw-cdn.org/a/830d3a6/1/o/osg_E_516_r360P.mp4"
+        },
+        {
+          "label": "480p",
+          "url": "https://cfp2.jw-cdn.org/a/19c3362/1/o/osg_E_516_r480P.mp4"
+        },
+        {
+          "label": "720p",
+          "url": "https://cfp2.jw-cdn.org/a/f6c3728/1/o/osg_E_516_r720P.mp4"
+        }
+      ],
+      "poster": "https://cms-imgp.jw-cdn.org/img/p/osg/univ/art/osg_univ_lss_516_lg.jpg",
+      "original": "https://cfp2.jw-cdn.org/a/f3cdff/1/o/osg_E_016_r144P.3gp",
+      "original_title": "Imagine the Time",
+      "paired_by": "key",
+      "alternatives": []
+    },
+    {
+      "id": "pub-sjjm_635_VIDEO",
+      "title": "135. Jehovah's Warm Appeal: \"Be Wise, My Son\" (With Audio Descriptions)",
+      "ad_source": "https://cfp2.jw-cdn.org/a/ec6e99/1/o/sjjm_E_635_r144P.3gp",
+      "ad_files": [
+        {
+          "label": "144p",
+          "url": "https://cfp2.jw-cdn.org/a/ec6e99/1/o/sjjm_E_635_r144P.3gp"
+        },
+        {
+          "label": "240p",
+          "url": "https://cfp2.jw-cdn.org/a/b49a2f/1/o/sjjm_E_635_r240P.mp4"
+        },
+        {
+          "label": "360p",
+          "url": "https://cfp2.jw-cdn.org/a/7c6cbc/1/o/sjjm_E_635_r360P.mp4"
+        },
+        {
+          "label": "480p",
+          "url": "https://cfp2.jw-cdn.org/a/6d1856/1/o/sjjm_E_635_r480P.mp4"
+        },
+        {
+          "label": "720p",
+          "url": "https://cfp2.jw-cdn.org/a/c3931d/1/o/sjjm_E_635_r720P.mp4"
+        }
+      ],
+      "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_635_lg.jpg",
+      "original": "https://cfp2.jw-cdn.org/a/5dc1f59/1/o/sjjm_E_135_r240P.mp4",
+      "original_title": "135. Jehovah's Warm Appeal: \"Be Wise, My Son\"",
+      "paired_by": "key",
+      "alternatives": [
+        {
+          "url": "https://cfp2.jw-cdn.org/a/c8ff9c/1/o/pksjj_E_135_r144P.3gp",
+          "title": "135.  Jehovah’s Warm Appeal: “Be Wise, My Son”",
+          "how": "similar title"
+        }
+      ]
+    },
+    {
+      "id": "pub-sjjm_661_VIDEO",
+      "title": "161. To Do Your Will Is My Delight (With Audio Descriptions)",
+      "ad_source": "https://cfp2.jw-cdn.org/a/9d883a/2/o/sjjm_E_661_r144P.3gp",
+      "ad_files": [
+        {
+          "label": "144p",
+          "url": "https://cfp2.jw-cdn.org/a/9d883a/2/o/sjjm_E_661_r144P.3gp"
+        },
+        {
+          "label": "240p",
+          "url": "https://cfp2.jw-cdn.org/a/fe3f23f/2/o/sjjm_E_661_r240P.mp4"
+        },
+        {
+          "label": "360p",
+          "url": "https://cfp2.jw-cdn.org/a/5df180b/2/o/sjjm_E_661_r360P.mp4"
+        },
+        {
+          "label": "480p",
+          "url": "https://cfp2.jw-cdn.org/a/4bf28cd/2/o/sjjm_E_661_r480P.mp4"
+        },
+        {
+          "label": "720p",
+          "url": "https://cfp2.jw-cdn.org/a/ff77bc/2/o/sjjm_E_661_r720P.mp4"
+        }
+      ],
+      "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_661_lg.jpg",
+      "original": "https://cfp2.jw-cdn.org/a/5d486b4/2/o/sjjm_E_161_r144P.3gp",
+      "original_title": "161. To Do Your Will Is My Delight",
       "paired_by": "key",
       "alternatives": []
     },
@@ -12683,38 +12683,6 @@
       "alternatives": []
     },
     {
-      "id": "pub-osg_516_VIDEO",
-      "title": "Imagine the Time (With Audio Descriptions)",
-      "ad_source": "https://cfp2.jw-cdn.org/a/761114/1/o/osg_E_516_r144P.3gp",
-      "ad_files": [
-        {
-          "label": "144p",
-          "url": "https://cfp2.jw-cdn.org/a/761114/1/o/osg_E_516_r144P.3gp"
-        },
-        {
-          "label": "240p",
-          "url": "https://cfp2.jw-cdn.org/a/8775593/1/o/osg_E_516_r240P.mp4"
-        },
-        {
-          "label": "360p",
-          "url": "https://cfp2.jw-cdn.org/a/830d3a6/1/o/osg_E_516_r360P.mp4"
-        },
-        {
-          "label": "480p",
-          "url": "https://cfp2.jw-cdn.org/a/19c3362/1/o/osg_E_516_r480P.mp4"
-        },
-        {
-          "label": "720p",
-          "url": "https://cfp2.jw-cdn.org/a/f6c3728/1/o/osg_E_516_r720P.mp4"
-        }
-      ],
-      "poster": "https://cms-imgp.jw-cdn.org/img/p/osg/univ/art/osg_univ_lss_516_lg.jpg",
-      "original": "https://cfp2.jw-cdn.org/a/f3cdff/1/o/osg_E_016_r144P.3gp",
-      "original_title": "Imagine the Time",
-      "paired_by": "key",
-      "alternatives": []
-    },
-    {
       "id": "pub-jwbrd_201502_102_VIDEO",
       "title": "Showing Hospitality at International Conventions (With Audio Descriptions)",
       "ad_source": "https://cfp2.jw-cdn.org/a/188a93/1/o/jwbrd_E_201502_102_r144P.3gp",
@@ -13813,6 +13781,81 @@
       "poster": "https://cms-imgp.jw-cdn.org/img/p/mwbv/202401/univ/art/mwbv_univ_202401_lss_101_lg.jpg",
       "original": "https://cfp2.jw-cdn.org/a/79e83c/1/o/mwbv_E_202401_01_r144P.3gp",
       "original_title": "Hospital Liaison Committees—How Do They Assist?",
+      "paired_by": "title",
+      "alternatives": []
+    },
+    {
+      "id": "pub-jwb-144_102_VIDEO",
+      "title": "160th Gilead Graduation—The Inside Story (With Audio Descriptions)",
+      "ad_source": "https://cfp2.jw-cdn.org/a/3ffbe7/1/o/jwb-144_E_102_r144P.3gp",
+      "ad_files": [
+        {
+          "label": "144p",
+          "url": "https://cfp2.jw-cdn.org/a/3ffbe7/1/o/jwb-144_E_102_r144P.3gp"
+        },
+        {
+          "label": "240p",
+          "url": "https://cfp2.jw-cdn.org/a/adadcf4/1/o/jwb-144_E_102_r240P.mp4"
+        },
+        {
+          "label": "360p",
+          "url": "https://cfp2.jw-cdn.org/a/a8ab8e/1/o/jwb-144_E_102_r360P.mp4"
+        },
+        {
+          "label": "480p",
+          "url": "https://cfp2.jw-cdn.org/a/1dbdf6d/1/o/jwb-144_E_102_r480P.mp4"
+        },
+        {
+          "label": "720p",
+          "url": "https://cfp2.jw-cdn.org/a/40e828/1/o/jwb-144_E_102_r720P.mp4"
+        }
+      ],
+      "poster": "https://cms-imgp.jw-cdn.org/img/p/jwb-144/univ/art/jwb-144_univ_lss_102_lg.jpg",
+      "original": "https://cfp2.jw-cdn.org/a/6d86e6/1/o/jwb-144_E_02_r144P.3gp",
+      "original_title": "160th Gilead Graduation—The Inside Story",
+      "paired_by": "title",
+      "alternatives": [
+        {
+          "url": "https://cfp2.jw-cdn.org/a/ac9a1c3/1/o/jwb-119_E_02_r144P.3gp",
+          "title": "156th Gilead Graduation—The Inside Story",
+          "how": "similar title"
+        },
+        {
+          "url": "https://cfp2.jw-cdn.org/a/5bcac0/1/o/jwb-085_E_04_r144P.3gp",
+          "title": "150th Gilead Graduation—The Inside Story",
+          "how": "similar title"
+        }
+      ]
+    },
+    {
+      "id": "pub-jwb-144_108_VIDEO",
+      "title": "Geoffrey W. Jackson: Should You Be Worried?—160th Gilead Graduation (With Audio Descriptions)",
+      "ad_source": "https://cfp2.jw-cdn.org/a/0e7119a/1/o/jwb-144_E_108_r144P.3gp",
+      "ad_files": [
+        {
+          "label": "144p",
+          "url": "https://cfp2.jw-cdn.org/a/0e7119a/1/o/jwb-144_E_108_r144P.3gp"
+        },
+        {
+          "label": "240p",
+          "url": "https://cfp2.jw-cdn.org/a/0d9fce/1/o/jwb-144_E_108_r240P.mp4"
+        },
+        {
+          "label": "360p",
+          "url": "https://cfp2.jw-cdn.org/a/344ba8/1/o/jwb-144_E_108_r360P.mp4"
+        },
+        {
+          "label": "480p",
+          "url": "https://cfp2.jw-cdn.org/a/fd418c/1/o/jwb-144_E_108_r480P.mp4"
+        },
+        {
+          "label": "720p",
+          "url": "https://cfp2.jw-cdn.org/a/26330c4/1/o/jwb-144_E_108_r720P.mp4"
+        }
+      ],
+      "poster": "https://cms-imgp.jw-cdn.org/img/p/jwb-144/univ/art/jwb-144_univ_lss_108_lg.jpg",
+      "original": "https://cfp2.jw-cdn.org/a/008a3f/1/o/jwb-144_E_08_r144P.3gp",
+      "original_title": "Geoffrey W. Jackson: Should You Be Worried?—160th Gilead Graduation",
       "paired_by": "title",
       "alternatives": []
     },
@@ -16408,6 +16451,38 @@
       "alternatives": []
     },
     {
+      "id": "pub-sjjm_507_VIDEO",
+      "title": "7. Jehovah, Our Strength (With Audio Descriptions)",
+      "ad_source": "https://cfp2.jw-cdn.org/a/6bc9ea/1/o/sjjm_E_507_r144P.3gp",
+      "ad_files": [
+        {
+          "label": "144p",
+          "url": "https://cfp2.jw-cdn.org/a/6bc9ea/1/o/sjjm_E_507_r144P.3gp"
+        },
+        {
+          "label": "240p",
+          "url": "https://cfp2.jw-cdn.org/a/2bb884a/1/o/sjjm_E_507_r240P.mp4"
+        },
+        {
+          "label": "360p",
+          "url": "https://cfp2.jw-cdn.org/a/f712f8/1/o/sjjm_E_507_r360P.mp4"
+        },
+        {
+          "label": "480p",
+          "url": "https://cfp2.jw-cdn.org/a/7e97d74/1/o/sjjm_E_507_r480P.mp4"
+        },
+        {
+          "label": "720p",
+          "url": "https://cfp2.jw-cdn.org/a/101adce/1/o/sjjm_E_507_r720P.mp4"
+        }
+      ],
+      "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_507_lg.jpg",
+      "original": "https://cfp2.jw-cdn.org/a/49b58f/1/o/sjjm_E_007_r240P.mp4",
+      "original_title": "7. Jehovah, Our Strength",
+      "paired_by": "key",
+      "alternatives": []
+    },
+    {
       "id": "pub-sjjm_508_VIDEO",
       "title": "8. Jehovah Is Our Refuge (With Audio Descriptions)",
       "ad_source": "https://cfp2.jw-cdn.org/a/8ab615/1/o/sjjm_E_508_r144P.3gp",
@@ -17666,6 +17741,44 @@
       "alternatives": []
     },
     {
+      "id": "pub-sjjm_546_VIDEO",
+      "title": "46. We Thank You, Jehovah (With Audio Descriptions)",
+      "ad_source": "https://cfp2.jw-cdn.org/a/933a428/1/o/sjjm_E_546_r144P.3gp",
+      "ad_files": [
+        {
+          "label": "144p",
+          "url": "https://cfp2.jw-cdn.org/a/933a428/1/o/sjjm_E_546_r144P.3gp"
+        },
+        {
+          "label": "240p",
+          "url": "https://cfp2.jw-cdn.org/a/089acf2/1/o/sjjm_E_546_r240P.mp4"
+        },
+        {
+          "label": "360p",
+          "url": "https://cfp2.jw-cdn.org/a/4c85ca/1/o/sjjm_E_546_r360P.mp4"
+        },
+        {
+          "label": "480p",
+          "url": "https://cfp2.jw-cdn.org/a/6e87153/1/o/sjjm_E_546_r480P.mp4"
+        },
+        {
+          "label": "720p",
+          "url": "https://cfp2.jw-cdn.org/a/574fb4b/1/o/sjjm_E_546_r720P.mp4"
+        }
+      ],
+      "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_546_lg.jpg",
+      "original": "https://cfp2.jw-cdn.org/a/410b34/1/o/sjjm_E_046_r240P.mp4",
+      "original_title": "46. We Thank You, Jehovah",
+      "paired_by": "key",
+      "alternatives": [
+        {
+          "url": "https://cfp2.jw-cdn.org/a/fca0fc/1/o/pksjj_E_046_r144P.3gp",
+          "title": "46.  We Thank You, Jehovah",
+          "how": "title"
+        }
+      ]
+    },
+    {
       "id": "pub-sjjm_547_VIDEO",
       "title": "47. Pray to Jehovah Each Day (With Audio Descriptions)",
       "ad_source": "https://cfp2.jw-cdn.org/a/998778/1/o/sjjm_E_547_r144P.3gp",
@@ -18465,6 +18578,38 @@
           "how": "title"
         }
       ]
+    },
+    {
+      "id": "pub-sjjm_571_VIDEO",
+      "title": "71. We Are Jehovah's Army! (With Audio Descriptions)",
+      "ad_source": "https://cfp2.jw-cdn.org/a/306725/1/o/sjjm_E_571_r144P.3gp",
+      "ad_files": [
+        {
+          "label": "144p",
+          "url": "https://cfp2.jw-cdn.org/a/306725/1/o/sjjm_E_571_r144P.3gp"
+        },
+        {
+          "label": "240p",
+          "url": "https://cfp2.jw-cdn.org/a/114388/1/o/sjjm_E_571_r240P.mp4"
+        },
+        {
+          "label": "360p",
+          "url": "https://cfp2.jw-cdn.org/a/f352bf4/1/o/sjjm_E_571_r360P.mp4"
+        },
+        {
+          "label": "480p",
+          "url": "https://cfp2.jw-cdn.org/a/42aea6/1/o/sjjm_E_571_r480P.mp4"
+        },
+        {
+          "label": "720p",
+          "url": "https://cfp2.jw-cdn.org/a/61f612/1/o/sjjm_E_571_r720P.mp4"
+        }
+      ],
+      "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_571_lg.jpg",
+      "original": "https://cfp2.jw-cdn.org/a/63e41d/2/o/sjjm_E_071_r144P.3gp",
+      "original_title": "71. We Are Jehovah's Army!",
+      "paired_by": "key",
+      "alternatives": []
     },
     {
       "id": "pub-sjjm_572_VIDEO",
@@ -20348,38 +20493,6 @@
       "alternatives": []
     },
     {
-      "id": "pub-sjjm_628_VIDEO",
-      "title": "128. Enduring to the End (With Audio Descriptions)",
-      "ad_source": "https://cfp2.jw-cdn.org/a/c7eb68/1/o/sjjm_E_628_r144P.3gp",
-      "ad_files": [
-        {
-          "label": "144p",
-          "url": "https://cfp2.jw-cdn.org/a/c7eb68/1/o/sjjm_E_628_r144P.3gp"
-        },
-        {
-          "label": "240p",
-          "url": "https://cfp2.jw-cdn.org/a/4791dd8/1/o/sjjm_E_628_r240P.mp4"
-        },
-        {
-          "label": "360p",
-          "url": "https://cfp2.jw-cdn.org/a/13f79f4/1/o/sjjm_E_628_r360P.mp4"
-        },
-        {
-          "label": "480p",
-          "url": "https://cfp2.jw-cdn.org/a/333fe11/1/o/sjjm_E_628_r480P.mp4"
-        },
-        {
-          "label": "720p",
-          "url": "https://cfp2.jw-cdn.org/a/950399/1/o/sjjm_E_628_r720P.mp4"
-        }
-      ],
-      "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_628_lg.jpg",
-      "original": "https://cfp2.jw-cdn.org/a/5a9ffb9/1/o/sjjm_E_128_r240P.mp4",
-      "original_title": "128. Enduring to the End",
-      "paired_by": "key",
-      "alternatives": []
-    },
-    {
       "id": "pub-sjjm_629_VIDEO",
       "title": "129. We Will Keep Enduring (With Audio Descriptions)",
       "ad_source": "https://cfp2.jw-cdn.org/a/33e35c/1/o/sjjm_E_629_r144P.3gp",
@@ -20554,44 +20667,6 @@
           "url": "https://cfp2.jw-cdn.org/a/8a76bf3/1/o/pksjj_E_134_r144P.3gp",
           "title": "134.  Children Are a Trust From God",
           "how": "title"
-        }
-      ]
-    },
-    {
-      "id": "pub-sjjm_635_VIDEO",
-      "title": "135. Jehovah's Warm Appeal: \"Be Wise, My Son\" (With Audio Descriptions)",
-      "ad_source": "https://cfp2.jw-cdn.org/a/ec6e99/1/o/sjjm_E_635_r144P.3gp",
-      "ad_files": [
-        {
-          "label": "144p",
-          "url": "https://cfp2.jw-cdn.org/a/ec6e99/1/o/sjjm_E_635_r144P.3gp"
-        },
-        {
-          "label": "240p",
-          "url": "https://cfp2.jw-cdn.org/a/b49a2f/1/o/sjjm_E_635_r240P.mp4"
-        },
-        {
-          "label": "360p",
-          "url": "https://cfp2.jw-cdn.org/a/7c6cbc/1/o/sjjm_E_635_r360P.mp4"
-        },
-        {
-          "label": "480p",
-          "url": "https://cfp2.jw-cdn.org/a/6d1856/1/o/sjjm_E_635_r480P.mp4"
-        },
-        {
-          "label": "720p",
-          "url": "https://cfp2.jw-cdn.org/a/c3931d/1/o/sjjm_E_635_r720P.mp4"
-        }
-      ],
-      "poster": "https://cms-imgp.jw-cdn.org/img/p/sjjm/univ/art/sjjm_univ_lss_635_lg.jpg",
-      "original": "https://cfp2.jw-cdn.org/a/5dc1f59/1/o/sjjm_E_135_r240P.mp4",
-      "original_title": "135. Jehovah's Warm Appeal: \"Be Wise, My Son\"",
-      "paired_by": "key",
-      "alternatives": [
-        {
-          "url": "https://cfp2.jw-cdn.org/a/c8ff9c/1/o/pksjj_E_135_r144P.3gp",
-          "title": "135.  Jehovah’s Warm Appeal: “Be Wise, My Son”",
-          "how": "similar title"
         }
       ]
     },
